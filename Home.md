@@ -1,3 +1,3 @@
 Welcome to the mqtt-chat-android-demo wiki!
 
-https://mqttchat.telifoun.com/developers/mqtt-chat-documentation
+https://mqtt-chat.com/developers/mqtt-chat-documentation
